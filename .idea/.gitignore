@@ -1,0 +1,21 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Flutter/Dart related
+video_app/.dart_tool/
+video_app/.flutter-plugins
+video_app/.flutter-plugins-dependencies
+video_app/.packages
+video_app/pubspec.lock
+
+# Build outputs
+video_app/build/
+video_app/ios/Pods/
+video_app/android/.gradle/
+video_app/android/app/build/
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
